@@ -90,5 +90,4 @@ The GPU validation remains future work.
 - [Learning Agent Execution for KV-Cache Management in Agentic Serving (CacheScout)](https://arxiv.org/abs/2608.14624).
 - [Agentic KV-Cache Management](https://github.com/MostafaaElhadidy/Agentic-KV-Cache-Management), by Mostafa Elhadidy — original replication, code, documentation and GPU results.
 - [vLLM](https://github.com/vllm-project/vllm).
-
-The original MIT copyright and permission notice are preserved in [LICENSE](LICENSE). The standalone follow-up experiment was developed with AI assistance.
+ 
