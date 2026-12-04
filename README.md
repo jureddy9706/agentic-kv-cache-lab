@@ -1,3 +1,5 @@
+> **Upstream attribution and status:** This repository contains Mostafa Elhadidy's [Agentic KV-Cache Management / CacheScout replication](https://github.com/MostafaaElhadidy/Agentic-KV-Cache-Management), distributed under its original MIT license (see LICENSE). The original README below describes the upstream author's implementation, hardware, experiments and results; those are not independent measurements by this repository's maintainer. Independent follow-up experiments are kept under `extensions/` and documented separately.
+
 # Agentic KV-Cache Management: a CacheScout replication on vLLM
 
 **Teaching the KV cache which agent runs next: an independent, end-to-end replication of *CacheScout* on a
